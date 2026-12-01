@@ -144,24 +144,12 @@
             <div class="hero-boondi-orbit" id="heroBoondiOrbit" aria-hidden="true"></div>
           </div>
 
-          <!-- Real-Photo Depth Satellite Medallions -->
+          <!-- Minimal Depth Accent Medallions -->
           <div class="hero-satellite hero-satellite--1" data-parallax="0.11" aria-hidden="true">
             <img src="assets/images/gulab-jamun.jpg" alt="" loading="eager" />
           </div>
           <div class="hero-satellite hero-satellite--2" data-parallax="-0.09" aria-hidden="true">
             <img src="assets/images/kaju-katli.jpg" alt="" loading="eager" />
-          </div>
-          <div class="hero-satellite hero-satellite--3" data-parallax="0.07" aria-hidden="true">
-            <img src="assets/images/rasmalai.jpg" alt="" loading="eager" />
-          </div>
-
-          <div class="hero-float-tag hero-float-tag--left" data-parallax="0.08">
-            <span class="tag-label">Saffron Infusion</span>
-            <span class="tag-value">Pampore Grade A+</span>
-          </div>
-          <div class="hero-float-tag hero-float-tag--right" data-parallax="-0.07">
-            <span class="tag-label">Crafted In</span>
-            <span class="tag-value">Pure Bilona Ghee</span>
           </div>
         </div>
 
@@ -177,46 +165,85 @@
       </div>
 
       <div class="hero-scroll-cue" aria-hidden="true">
-        <span>Scroll to Unfold</span>
+        <span>Scroll to Open the Box</span>
         <div class="scroll-line"></div>
       </div>
     </section>
 
     <!-- =========================================================
-         2. SPECIAL LADDU EXPLOSION ANIMATION
+         2. 3D ROYAL MITHAI BOX UNBOXING & LADDU BURST ON SCROLL
     ========================================================= -->
-    <section id="magic-motichoor" class="explosion-section">
-      <div class="explosion-pin-stage" id="explosionStage">
-        <div class="explosion-glow-backdrop" id="explosionGlowBackdrop" aria-hidden="true"></div>
+    <section id="magic-motichoor" class="unbox-section">
+      <div class="unbox-pin-stage" id="unboxStage">
+        <div class="unbox-ambient-glow" id="unboxAmbientGlow" aria-hidden="true"></div>
 
-        <div class="explosion-header">
-          <span class="section-kicker">Interactive Scroll Spectacle</span>
+        <div class="unbox-header">
+          <span class="section-kicker section-kicker--gold">Interactive Scroll Unboxing</span>
           <h2 class="section-title section-title--light">Magic of Motichoor</h2>
-          <p class="explosion-subtitle">
-            Watch a single heirloom laddu fracture into hundreds of golden boondi pearls—and reassemble in pure
-            radiance.
+          <p class="unbox-subtitle" id="unboxPhaseText">
+            Scroll gently to unseal our velvet Mithai Box &amp; watch freshly rolled golden laddus burst forth.
           </p>
         </div>
 
-        <!-- Central Stage: Photorealistic Laddu + High-DPI Particle Canvas -->
-        <div class="explosion-canvas-wrap">
-          <canvas id="ladduExplosionCanvas" aria-hidden="true"></canvas>
-          <div class="explosion-laddu-core" id="explosionLadduCore">
-            <img src="assets/images/motichoor-laddu-hero.jpg"
-              alt="3D rotating Motichoor Laddu fracturing into golden boondi particles" class="explosion-laddu-img"
-              width="420" height="420" loading="lazy" data-fallback="laddu" />
+        <!-- 3D Perspective Royal Mithai Box + Packed & Bursting Real Laddus -->
+        <div class="unbox-arena" id="unboxArena">
+          <!-- Container for 28 Real Laddus Bursting Out on Scroll -->
+          <div class="laddu-burst-layer" id="ladduBurstLayer" aria-hidden="true"></div>
+
+          <!-- 3D Mithai Box Assembly -->
+          <div class="mithai-box-3d" id="mithaiBox3d">
+            <!-- Box Base Tray (Packed Inside with 9 Real Laddus) -->
+            <div class="box-base">
+              <div class="box-tray-velvet">
+                <div class="box-packed-grid" id="boxPackedGrid">
+                  <div class="packed-cup"><div class="laddu-sphere"><img src="assets/images/motichoor-laddu-hero.jpg" alt="Packed Motichoor Laddu" /></div></div>
+                  <div class="packed-cup"><div class="laddu-sphere"><img src="assets/images/motichoor-laddu-hero.jpg" alt="Packed Motichoor Laddu" /></div></div>
+                  <div class="packed-cup"><div class="laddu-sphere"><img src="assets/images/motichoor-laddu-hero.jpg" alt="Packed Motichoor Laddu" /></div></div>
+                  <div class="packed-cup"><div class="laddu-sphere"><img src="assets/images/motichoor-laddu-hero.jpg" alt="Packed Motichoor Laddu" /></div></div>
+                  <div class="packed-cup"><div class="laddu-sphere"><img src="assets/images/motichoor-laddu-hero.jpg" alt="Packed Motichoor Laddu" /></div></div>
+                  <div class="packed-cup"><div class="laddu-sphere"><img src="assets/images/motichoor-laddu-hero.jpg" alt="Packed Motichoor Laddu" /></div></div>
+                  <div class="packed-cup"><div class="laddu-sphere"><img src="assets/images/motichoor-laddu-hero.jpg" alt="Packed Motichoor Laddu" /></div></div>
+                  <div class="packed-cup"><div class="laddu-sphere"><img src="assets/images/motichoor-laddu-hero.jpg" alt="Packed Motichoor Laddu" /></div></div>
+                  <div class="packed-cup"><div class="laddu-sphere"><img src="assets/images/motichoor-laddu-hero.jpg" alt="Packed Motichoor Laddu" /></div></div>
+                </div>
+              </div>
+              <div class="box-front-rim">
+                <span>MITHAAS &middot; ROYAL MOTICHOOR RESERVE</span>
+              </div>
+            </div>
+
+            <!-- 3D Hinged Velvet & Gold Lid -->
+            <div class="box-lid" id="mithaiBoxLid">
+              <div class="box-lid-inner">
+                <div class="lid-foil-crest">
+                  <span>EST. 1954 &middot; JAIPUR</span>
+                  <strong>Pure Bilona Ghee &amp; Kashmiri Kesar</strong>
+                </div>
+              </div>
+              <div class="box-lid-outer">
+                <div class="lid-border-frame">
+                  <div class="lid-emblem">
+                    <span class="lid-star">✦</span>
+                    <span class="lid-brand">MITHAAS</span>
+                    <span class="lid-sub">Handcrafted Royal Box</span>
+                  </div>
+                </div>
+                <div class="box-ribbon-h" id="boxRibbonH"></div>
+                <div class="box-ribbon-v" id="boxRibbonV"></div>
+                <div class="box-seal" id="boxSeal">✦</div>
+              </div>
+            </div>
           </div>
-          <div class="reconstruction-flash" id="reconstructionFlash" aria-hidden="true"></div>
         </div>
 
-        <!-- Live Choreography Phase HUD -->
-        <div class="explosion-hud">
-          <div class="explosion-phase-pill" id="explosionPhaseLabel">01 &middot; Sacred Awakening</div>
+        <!-- Clean Scroll Status HUD -->
+        <div class="unbox-hud">
+          <span class="explosion-phase-pill" id="explosionPhaseLabel">01 &middot; Sealed Velvet Box</span>
           <div class="explosion-progress-track" aria-hidden="true">
             <div class="explosion-progress-fill" id="explosionProgressFill"></div>
           </div>
           <button type="button" class="btn-outline-gold btn-sm" id="replayExplosionBtn">
-            Replay Alchemy
+            Replay Unboxing
           </button>
         </div>
       </div>
