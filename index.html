@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MITHAAS – The Art of Indian Sweets. A luxury editorial journey into handcrafted Motichoor Laddu, Kaju Katli, Gulab Jamun, Jalebi, and royal festive mithai." />
+  <meta name="theme-color" content="#3A0814" />
+  <title>MITHAAS – The Art of Indian Sweets</title>
+
+  <!-- Google Fonts: Luxury Editorial Serif & Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Custom Luxury Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-mandala"></div>
+      <span class="preloader-brand">MITHAAS</span>
+      <span class="preloader-tagline">The Art of Indian Sweets</span>
+      <div class="preloader-bar"><span class="preloader-fill"></span></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="MITHAAS Home">
+        <span class="logo-ornament" aria-hidden="true">✦</span>
+        <span class="logo-text">MITHAAS</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#our-story" class="nav-link">Our Story</a>
+        <a href="#sweets" class="nav-link">Sweets</a>
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="nav-tasting-btn" id="openTastingDrawerBtn" aria-label="View curated tasting box">
+          <span>Tasting Box</span>
+          <span class="tasting-badge" id="tastingCount">0</span>
+        </button>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <div class="mobile-menu-header">
+        <span class="logo-text">MITHAAS</span>
+        <button type="button" class="mobile-close" id="mobileCloseBtn" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="mobile-nav-links" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#magic-motichoor" class="mobile-nav-link">Magic of Motichoor</a>
+        <a href="#chashni-experience" class="mobile-nav-link">Chashni Craft</a>
+        <a href="#sweets" class="mobile-nav-link">Sweets</a>
+        <a href="#our-story" class="mobile-nav-link">Our Story</a>
+        <a href="#collections" class="mobile-nav-link">Collections</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <p>Handcrafted daily in pure Bilona ghee &amp; Pampore saffron.</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- =========================================================
+         1. HERO SECTION – WOW EXPERIENCE
+    ========================================================= -->
+    <section id="home" class="hero-section">
+      <canvas id="heroParticlesCanvas" class="particles-canvas" aria-hidden="true"></canvas>
+
+      <!-- Decorative Parallax Background Motifs -->
+      <div class="hero-bg-orbs" aria-hidden="true">
+        <div class="hero-orb hero-orb--saffron" data-parallax="0.06"></div>
+        <div class="hero-orb hero-orb--burgundy" data-parallax="-0.04"></div>
+        <div class="hero-mandala-ring hero-mandala-ring--outer" data-parallax="0.03"></div>
+        <div class="hero-mandala-ring hero-mandala-ring--inner" data-parallax="-0.05"></div>
+        <svg class="hero-arch-svg" viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg" data-parallax="0.02">
+          <path d="M80 900V380C80 220 220 140 400 50C580 140 720 220 720 380V900" stroke="url(#archGold)" stroke-width="1.2" stroke-opacity="0.35"/>
+          <path d="M120 900V395C120 255 245 180 400 95C555 180 680 255 680 395V900" stroke="url(#archGold)" stroke-width="0.7" stroke-dasharray="6 8" stroke-opacity="0.28"/>
+          <defs>
+            <linearGradient id="archGold" x1="400" y1="50" x2="400" y2="900" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#F8D26A"/>
+              <stop offset="1" stop-color="#E6AF38" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="hero-container">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-line"></span>
+          <span>EST. 1954 &middot; ROYAL INDIAN CONFECTIONERY</span>
+          <span class="eyebrow-line"></span>
+        </div>
+
+        <h1 class="hero-headline" id="heroHeadline">
+          Har Mithaas Mein Chhupi Hai Ek Kahaani
+        </h1>
+
+        <p class="hero-subheading" id="heroSubheading">
+          Tradition, crafted with love. Every bite tells a story.
+        </p>
+
+        <!-- Giant Motichoor Laddu Hero Centerpiece -->
+        <div class="hero-centerpiece" id="heroCenterpiece">
+          <div class="hero-laddu-aura"></div>
+          <div class="hero-laddu-wrapper" id="heroLadduWrapper">
+            <img
+              src="assets/images/motichoor-laddu-hero.jpg"
+              alt="Giant glistening saffron Motichoor Laddu crowned with pistachio and silver varq"
+              class="hero-laddu-img"
+              width="520"
+              height="520"
+              loading="eager"
+              decoding="async"
+              data-fallback="laddu"
+            />
+            <!-- Floating Boondi Particles around the Laddu -->
+            <div class="hero-boondi-orbit" id="heroBoondiOrbit" aria-hidden="true"></div>
+          </div>
+          <div class="hero-float-tag hero-float-tag--left" data-parallax="0.08">
+            <span class="tag-label">Saffron Infusion</span>
+            <span class="tag-value">Pampore Grade A+</span>
+          </div>
+          <div class="hero-float-tag hero-float-tag--right" data-parallax="-0.07">
+            <span class="tag-label">Crafted In</span>
+            <span class="tag-value">Pure Bilona Ghee</span>
+          </div>
+        </div>
+
+        <div class="hero-cta-wrap">
+          <button type="button" class="btn-luxury-primary" id="discoverMithaasBtn">
+            <span>Discover the Mithaas</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <span>Scroll to Unfold</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. SPECIAL LADDU EXPLOSION ANIMATION
+    ========================================================= -->
+    <section id="magic-motichoor" class="explosion-section">
+      <div class="explosion-pin-stage" id="explosionStage">
+        <div class="explosion-glow-backdrop" id="explosionGlowBackdrop" aria-hidden="true"></div>
+
+        <div class="explosion-header">
+          <span class="section-kicker">Interactive Scroll Spectacle</span>
+          <h2 class="section-title section-title--light">Magic of Motichoor</h2>
+          <p class="explosion-subtitle">
+            Watch a single heirloom laddu fracture into hundreds of golden boondi pearls—and reassemble in pure radiance.
+          </p>
+        </div>
+
+        <!-- Central Stage: Photorealistic Laddu + High-DPI Particle Canvas -->
+        <div class="explosion-canvas-wrap">
+          <canvas id="ladduExplosionCanvas" aria-hidden="true"></canvas>
+          <div class="explosion-laddu-core" id="explosionLadduCore">
+            <img
+              src="assets/images/motichoor-laddu-hero.jpg"
+              alt="3D rotating Motichoor Laddu fracturing into golden boondi particles"
+              class="explosion-laddu-img"
+              width="420"
+              height="420"
+              loading="lazy"
+              data-fallback="laddu"
+            />
+          </div>
+          <div class="reconstruction-flash" id="reconstructionFlash" aria-hidden="true"></div>
+        </div>
+
+        <!-- Live Choreography Phase HUD -->
+        <div class="explosion-hud">
+          <div class="explosion-phase-pill" id="explosionPhaseLabel">01 &middot; Sacred Awakening</div>
+          <div class="explosion-progress-track" aria-hidden="true">
+            <div class="explosion-progress-fill" id="explosionProgressFill"></div>
+          </div>
+          <button type="button" class="btn-outline-gold btn-sm" id="replayExplosionBtn">
+            Replay Alchemy
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. CHASHNI EXPERIENCE SECTION
+    ========================================================= -->
+    <section id="chashni-experience" class="chashni-section">
+      <div class="section-container chashni-grid">
+        <div class="chashni-copy">
+          <span class="section-kicker section-kicker--gold">Liquid Gold Ritual</span>
+          <h2 class="section-title section-title--light">Dipped in Pure Happiness</h2>
+          <p class="chashni-lead">
+            Slow-simmered Kashmiri saffron, crushed green cardamom, and mountain rosewater unite in warm amber chashni—caressing velvety khoya spheres until they glisten like burnished mahogany.
+          </p>
+          <div class="chashni-notes">
+            <div class="note-item">
+              <span class="note-metric">42°C</span>
+              <span class="note-desc">Optimal syrup immersion warmth</span>
+            </div>
+            <div class="note-item">
+              <span class="note-metric">6 hrs</span>
+              <span class="note-desc">Slow infusion for melt-in-mouth core</span>
+            </div>
+          </div>
+          <button type="button" class="btn-luxury-primary" id="pourChashniBtn">
+            <span>Pour Fresh Chashni</span>
+            <span aria-hidden="true">✦</span>
+          </button>
+        </div>
+
+        <div class="chashni-stage" id="chashniStage">
+          <!-- Pouring Golden Sugar Syrup SVG Stream -->
+          <svg class="chashni-pour-svg" viewBox="0 0 360 480" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="syrupStreamGrad" x1="180" y1="0" x2="180" y2="340" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFE08A"/>
+                <stop offset="50%" stop-color="#F59E0B"/>
+                <stop offset="100%" stop-color="#D97706"/>
+              </linearGradient>
+              <radialGradient id="syrupPoolGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.95"/>
+                <stop offset="65%" stop-color="#D97706" stop-opacity="0.85"/>
+                <stop offset="100%" stop-color="#78350F" stop-opacity="0.4"/>
+              </radialGradient>
+            </defs>
+
+            <!-- Falling Viscous Syrup Ribbon -->
+            <path
+              id="chashniStreamPath"
+              d="M174 0 C172 80 176 150 178 265 C180 285 182 285 184 265 C186 150 190 80 186 0 Z"
+              fill="url(#syrupStreamGrad)"
+            />
+            <!-- Gloss Highlight Inside Stream -->
+            <path
+              id="chashniStreamSheen"
+              d="M178 0 C177 80 179 160 180 250"
+              stroke="#FFFBEB"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-opacity="0.7"
+            />
+            <!-- Concentric Liquid Ripples at Base -->
+            <ellipse class="chashni-ripple chashni-ripple--1" cx="180" cy="348" rx="48" ry="12" stroke="#FCD34D" stroke-width="2"/>
+            <ellipse class="chashni-ripple chashni-ripple--2" cx="180" cy="348" rx="85" ry="20" stroke="#F59E0B" stroke-width="1.5"/>
+            <ellipse class="chashni-ripple chashni-ripple--3" cx="180" cy="348" rx="125" ry="28" stroke="#FBBF24" stroke-width="1"/>
+          </svg>
+
+          <!-- Animated Syrup Droplets -->
+          <div class="chashni-droplets" id="chashniDroplets" aria-hidden="true">
+            <span class="syrup-drop d1"></span>
+            <span class="syrup-drop d2"></span>
+            <span class="syrup-drop d3"></span>
+            <span class="syrup-drop d4"></span>
+            <span class="syrup-drop d5"></span>
+            <span class="syrup-drop d6"></span>
+          </div>
+
+          <!-- Gulab Jamun Subject with Glossy Highlight Mask -->
+          <div class="gulab-jamun-vessel" id="gulabJamunVessel">
+            <div class="gulab-jamun-frame">
+              <img
+                src="assets/images/gulab-jamun.jpg"
+                alt="Rich mahogany Gulab Jamun glistening in golden saffron chashni"
+                class="gulab-jamun-img"
+                width="440"
+                height="440"
+                loading="lazy"
+                data-fallback="gulab"
+              />
+              <div class="gulab-gloss-overlay" id="gulabGlossOverlay" aria-hidden="true"></div>
+            </div>
+            <div class="chashni-bowl-glow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. JALEBI SPIRAL ANIMATION
+    ========================================================= -->
+    <section id="jalebi-spiral" class="jalebi-section">
+      <!-- Counter-rotating Decorative Circles -->
+      <div class="jalebi-rings" aria-hidden="true">
+        <div class="jalebi-ring jalebi-ring--cw"></div>
+        <div class="jalebi-ring jalebi-ring--ccw"></div>
+        <div class="jalebi-ring jalebi-ring--outer"></div>
+      </div>
+
+      <div class="section-container jalebi-layout">
+        <div class="jalebi-visual-stage">
+          <!-- Animated Self-Drawing Jalebi Spiral SVG + Real Photo Layer -->
+          <div class="jalebi-spiral-wrapper" id="jalebiSpiralWrapper">
+            <img
+              src="assets/images/jalebi.jpg"
+              alt="Crisp saffron-orange concentric spiral Jalebi glistening with syrup"
+              class="jalebi-photo"
+              width="460"
+              height="460"
+              loading="lazy"
+              data-fallback="jalebi"
+            />
+            <svg class="jalebi-svg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="jalebiStrokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFF3B0"/>
+                  <stop offset="45%" stop-color="#FF9F1C"/>
+                  <stop offset="100%" stop-color="#D9480F"/>
+                </linearGradient>
+                <filter id="jalebiGlow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="4" result="blur"/>
+                  <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                </filter>
+              </defs>
+              <!-- Authentic Concentric Hand-Piped Jalebi Spiral -->
+              <path
+                id="jalebiSpiralPath"
+                d="M200 200
+                   m 0,-8
+                   a 8,8 0 1,1 -8,8
+                   a 18,18 0 1,1 22,18
+                   a 30,30 0 1,1 -38,-22
+                   a 44,44 0 1,1 54,30
+                   a 60,60 0 1,1 -72,-38
+                   a 78,78 0 1,1 92,46
+                   a 96,96 0 1,1 -112,-54
+                   a 115,115 0 1,1 132,62
+                   a 134,134 0 1,1 -145,-35"
+                stroke="url(#jalebiStrokeGrad)"
+                stroke-width="11"
+                stroke-linecap="round"
+                filter="url(#jalebiGlow)"
+              />
+              <!-- Crispy Inner Syrup Rim -->
+              <path
+                id="jalebiHighlightPath"
+                d="M200 200
+                   m 0,-8
+                   a 8,8 0 1,1 -8,8
+                   a 18,18 0 1,1 22,18
+                   a 30,30 0 1,1 -38,-22
+                   a 44,44 0 1,1 54,30
+                   a 60,60 0 1,1 -72,-38
+                   a 78,78 0 1,1 92,46
+                   a 96,96 0 1,1 -112,-54
+                   a 115,115 0 1,1 132,62"
+                stroke="#FFF7D6"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-opacity="0.8"
+              />
+            </svg>
+            <!-- Travelling Golden Shine -->
+            <div class="jalebi-shine" aria-hidden="true"></div>
+          </div>
+          <!-- Falling Chashni Droplets (Independent of Jalebi Rotation) -->
+          <div class="jalebi-droplets" aria-hidden="true">
+            <span class="j-drop"></span>
+            <span class="j-drop"></span>
+            <span class="j-drop"></span>
+            <span class="j-drop"></span>
+            <span class="j-drop"></span>
+          </div>
+        </div>
+
+        <div class="jalebi-copy">
+          <span class="section-kicker section-kicker--dark">Saffron &amp; Crispness</span>
+          <h2 class="section-title section-title--dark">Life Is Better in Spirals</h2>
+          <p class="jalebi-lead">
+            Fermented batter piped in a single unbroken golden ribbon into bubbling desi ghee, plunged warm into saffron-infused syrup—every spiral crackles before melting away.
+          </p>
+          <ul class="jalebi-highlights">
+            <li><span>✦</span> 14-hour natural heirloom fermentation</li>
+            <li><span>✦</span> Hand-piped through traditional muslin cloth</li>
+            <li><span>✦</span> Served warm with chilled kesar rabri</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SIGNATURE SWEETS SECTION (HORIZONTAL SCROLL GALLERY)
+    ========================================================= -->
+    <section id="sweets" class="sweets-section">
+      <div class="sweets-intro">
+        <div class="section-container sweets-intro-inner">
+          <div>
+            <span class="section-kicker section-kicker--burgundy">The Royal Menu</span>
+            <h2 class="section-title section-title--dark">Signature Confections</h2>
+          </div>
+          <p class="sweets-intro-desc">
+            Scroll horizontally through eight icons of Indian mithai—each crafted fresh at dawn using single-origin nuts, heirloom grains, and pure saffron.
+          </p>
+        </div>
+      </div>
+
+      <div class="sweets-horizontal-pin" id="sweetsHorizontalPin">
+        <div class="sweets-track" id="sweetsTrack">
+          <!-- 1. Motichoor Laddu -->
+          <article class="sweet-card sweet-card--saffron" data-sweet="motichoor">
+            <div class="sweet-card-glow" aria-hidden="true"></div>
+            <div class="sweet-card-top">
+              <span class="sweet-index">01</span>
+              <span class="sweet-badge">House Icon</span>
+            </div>
+            <div class="sweet-img-wrap">
+              <img src="assets/images/motichoor-laddu-hero.jpg" alt="Motichoor Laddu" loading="lazy" data-fallback="laddu" />
+            </div>
+            <div class="sweet-card-body">
+              <h3 class="sweet-name">Motichoor Laddu</h3>
+              <p class="sweet-desc">Delicate golden boondi pearls simmered in saffron-cardamom syrup and studded with melon seeds.</p>
+              <div class="sweet-footer">
+                <span class="sweet-price">₹720 <small>/ 500g</small></span>
+                <button type="button" class="btn-explore" data-sweet-id="motichoor">Explore</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Kaju Katli -->
+          <article class="sweet-card sweet-card--silver" data-sweet="kaju-katli">
+            <div class="sweet-card-glow" aria-hidden="true"></div>
+            <div class="sweet-card-top">
+              <span class="sweet-index">02</span>
+              <span class="sweet-badge">Silver Varq</span>
+            </div>
+            <div class="sweet-img-wrap">
+              <img src="assets/images/kaju-katli.jpg" alt="Kaju Katli" loading="lazy" data-fallback="kaju" />
+            </div>
+            <div class="sweet-card-body">
+              <h3 class="sweet-name">Kaju Katli</h3>
+              <p class="sweet-desc">Velvety Goan W180 cashew fudge cut into luminous diamonds and dressed in edible pure silver leaf.</p>
+              <div class="sweet-footer">
+                <span class="sweet-price">₹940 <small>/ 500g</small></span>
+                <button type="button" class="btn-explore" data-sweet-id="kaju-katli">Explore</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Gulab Jamun -->
+          <article class="sweet-card sweet-card--burgundy" data-sweet="gulab-jamun">
+            <div class="sweet-card-glow" aria-hidden="true"></div>
+            <div class="sweet-card-top">
+              <span class="sweet-index">03</span>
+              <span class="sweet-badge">Warm Classic</span>
+            </div>
+            <div class="sweet-img-wrap">
+              <img src="assets/images/gulab-jamun.jpg" alt="Gulab Jamun" loading="lazy" data-fallback="gulab" />
+            </div>
+            <div class="sweet-card-body">
+              <h3 class="sweet-name">Gulab Jamun</h3>
+              <p class="sweet-desc">Slow-browned khoya spheres infused with rosewater, green cardamom, and pistachio hearts.</p>
+              <div class="sweet-footer">
+                <span class="sweet-price">₹640 <small>/ 500g</small></span>
+                <button type="button" class="btn-explore" data-sweet-id="gulab-jamun">Explore</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Jalebi -->
+          <article class="sweet-card sweet-card--amber" data-sweet="jalebi">
+            <div class="sweet-card-glow" aria-hidden="true"></div>
+            <div class="sweet-card-top">
+              <span class="sweet-index">04</span>
+              <span class="sweet-badge">Crisp Spiral</span>
+            </div>
+            <div class="sweet-img-wrap">
+              <img src="assets/images/jalebi.jpg" alt="Kesar Jalebi" loading="lazy" data-fallback="jalebi" />
+            </div>
+            <div class="sweet-card-body">
+              <h3 class="sweet-name">Jalebi</h3>
+              <p class="sweet-desc">Crackling heirloom-fermented saffron spirals fried in Bilona ghee and soaked in warm chashni.</p>
+              <div class="sweet-footer">
+                <span class="sweet-price">₹580 <small>/ 500g</small></span>
+                <button type="button" class="btn-explore" data-sweet-id="jalebi">Explore</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Rasmalai -->
+          <article class="sweet-card sweet-card--cream" data-sweet="rasmalai">
+            <div class="sweet-card-glow" aria-hidden="true"></div>
+            <div class="sweet-card-top">
+              <span class="sweet-index">05</span>
+              <span class="sweet-badge">Royal Chilled</span>
+            </div>
+            <div class="sweet-img-wrap">
+              <img src="assets/images/rasmalai.jpg" alt="Kesar Rasmalai" loading="lazy" data-fallback="rasmalai" />
+            </div>
+            <div class="sweet-card-body">
+              <h3 class="sweet-name">Rasmalai</h3>
+              <p class="sweet-desc">Cloud-soft chhena medallions resting in chilled, slow-reduced saffron rabri and Iranian pistachios.</p>
+              <div class="sweet-footer">
+                <span class="sweet-price">₹780 <small>/ 6 pcs</small></span>
+                <button type="button" class="btn-explore" data-sweet-id="rasmalai">Explore</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Peda -->
+          <article class="sweet-card sweet-card--gold" data-sweet="peda">
+            <div class="sweet-card-glow" aria-hidden="true"></div>
+            <div class="sweet-card-top">
+              <span class="sweet-index">06</span>
+              <span class="sweet-badge">Heritage Stamp</span>
+            </div>
+            <div class="sweet-img-wrap">
+              <img src="assets/images/peda.jpg" alt="Kesar Peda" loading="lazy" data-fallback="peda" />
+            </div>
+            <div class="sweet-card-body">
+              <h3 class="sweet-name">Peda</h3>
+              <p class="sweet-desc">Hand-pressed medallions of slow-caramelized A2 milk mawa scented with nutmeg and Pampore kesar.</p>
+              <div class="sweet-footer">
+                <span class="sweet-price">₹690 <small>/ 500g</small></span>
+                <button type="button" class="btn-explore" data-sweet-id="peda">Explore</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Soan Papdi -->
+          <article class="sweet-card sweet-card--bronze" data-sweet="soan-papdi">
+            <div class="sweet-card-glow" aria-hidden="true"></div>
+            <div class="sweet-card-top">
+              <span class="sweet-index">07</span>
+              <span class="sweet-badge">Spun Silk</span>
+            </div>
+            <div class="sweet-img-wrap">
+              <img src="assets/images/soan-papdi.jpg" alt="Flaky Soan Papdi" loading="lazy" data-fallback="soan" />
+            </div>
+            <div class="sweet-card-body">
+              <h3 class="sweet-name">Soan Papdi</h3>
+              <p class="sweet-desc">Thousand-layered spun-sugar gossamer cubes toasted in gram flour, ghee, and roasted almonds.</p>
+              <div class="sweet-footer">
+                <span class="sweet-price">₹620 <small>/ 500g</small></span>
+                <button type="button" class="btn-explore" data-sweet-id="soan-papdi">Explore</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Milk Cake -->
+          <article class="sweet-card sweet-card--chocolate" data-sweet="milk-cake">
+            <div class="sweet-card-glow" aria-hidden="true"></div>
+            <div class="sweet-card-top">
+              <span class="sweet-index">08</span>
+              <span class="sweet-badge">Alwar Legacy</span>
+            </div>
+            <div class="sweet-img-wrap">
+              <img src="assets/images/milk-cake.jpg" alt="Alwar Milk Cake" loading="lazy" data-fallback="milkcake" />
+            </div>
+            <div class="sweet-card-body">
+              <h3 class="sweet-name">Milk Cake</h3>
+              <p class="sweet-desc">Granular caramelized milk fudge boasting a deep toasted-amber heart wrapped in creamy edges.</p>
+              <div class="sweet-footer">
+                <span class="sweet-price">₹760 <small>/ 500g</small></span>
+                <button type="button" class="btn-explore" data-sweet-id="milk-cake">Explore</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. KAJU KATLI GEOMETRIC SECTION
+    ========================================================= -->
+    <section id="kaju-geometric" class="kaju-section">
+      <div class="section-container kaju-layout">
+        <div class="kaju-copy">
+          <span class="section-kicker section-kicker--silver">Chandi Varq Precision</span>
+          <h2 class="section-title section-title--dark">Crafted Like a Precious Jewel</h2>
+          <p class="kaju-lead">
+            Stone-ground Goan cashews folded into warm cane-sugar syrup, rolled to an exact 4mm thickness, and hand-draped in pure 99.9% edible silver leaf before diamond-cutting.
+          </p>
+          <div class="kaju-specs">
+            <div>
+              <strong>W180 Grade</strong>
+              <span>Whole Ivory Cashews</span>
+            </div>
+            <div>
+              <strong>0% Fillers</strong>
+              <span>No starch or glucose</span>
+            </div>
+            <div>
+              <strong>4mm Cut</strong>
+              <span>Signature bevel edge</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="kaju-mosaic-stage" id="kajuMosaicStage">
+          <!-- Geometric Arrangement of Diamond Kaju Katli Pieces -->
+          <div class="kaju-diamond kaju-piece-1" data-dir="top-left">
+            <div class="kaju-surface"></div>
+            <div class="varq-shine"></div>
+          </div>
+          <div class="kaju-diamond kaju-piece-2" data-dir="top-right">
+            <div class="kaju-surface"></div>
+            <div class="varq-shine"></div>
+          </div>
+          <div class="kaju-diamond kaju-piece-3" data-dir="bottom-left">
+            <div class="kaju-surface"></div>
+            <div class="varq-shine"></div>
+          </div>
+          <div class="kaju-diamond kaju-piece-4" data-dir="bottom-right">
+            <div class="kaju-surface"></div>
+            <div class="varq-shine"></div>
+          </div>
+          <div class="kaju-diamond kaju-piece-5" data-dir="left">
+            <div class="kaju-surface"></div>
+            <div class="varq-shine"></div>
+          </div>
+          <div class="kaju-diamond kaju-piece-6" data-dir="right">
+            <div class="kaju-surface"></div>
+            <div class="varq-shine"></div>
+          </div>
+
+          <!-- Central Larger Hero Kaju Katli Jewel -->
+          <div class="kaju-diamond kaju-piece-center" id="kajuCenterPiece">
+            <img src="assets/images/kaju-katli.jpg" alt="Diamond Kaju Katli with silver varq" loading="lazy" data-fallback="kaju" />
+            <div class="varq-shine varq-shine--center"></div>
+            <span class="kaju-saffron-thread" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. INGREDIENT STORY SECTION
+    ========================================================= -->
+    <section id="ingredients" class="ingredients-section">
+      <div class="section-container">
+        <div class="ingredients-header">
+          <span class="section-kicker section-kicker--gold">Alchemy of Purity</span>
+          <h2 class="section-title section-title--light">Only the Finest Ingredients</h2>
+          <p class="ingredients-sub">
+            Every creation begins long before the brass kadhai is lit—with single-estate harvests gathered across India.
+          </p>
+        </div>
+
+        <div class="ingredients-orbit-stage" id="ingredientsOrbitStage">
+          <!-- Central Unified Sweet Composition -->
+          <div class="ingredients-core" id="ingredientsCore">
+            <div class="ingredients-core-ring"></div>
+            <img
+              src="assets/images/rasmalai.jpg"
+              alt="Unified composition of pure saffron, milk, ghee, and dry fruits"
+              class="ingredients-core-img"
+              width="280"
+              height="280"
+              loading="lazy"
+              data-fallback="rasmalai"
+            />
+            <span class="ingredients-core-badge">100% Pure &amp; Natural</span>
+          </div>
+
+          <!-- 6 Orbiting / Converging Ingredients -->
+          <div class="ingredient-card ing-1" data-origin="tl">
+            <div class="ing-icon" aria-hidden="true">🥛</div>
+            <h3>Fresh Milk</h3>
+            <p>Grass-fed A2 Gir cow milk simmered slowly in iron kettles.</p>
+          </div>
+
+          <div class="ingredient-card ing-2" data-origin="tr">
+            <div class="ing-icon" aria-hidden="true">✨</div>
+            <h3>Pure Desi Ghee</h3>
+            <p>Hand-churned cultured Bilona ghee with nutty golden aroma.</p>
+          </div>
+
+          <div class="ingredient-card ing-3" data-origin="ml">
+            <div class="ing-icon" aria-hidden="true">🌰</div>
+            <h3>Premium Dry Fruits</h3>
+            <p>Roast-selected Iranian pistachios, Mamra almonds &amp; Goan cashews.</p>
+          </div>
+
+          <div class="ingredient-card ing-4" data-origin="mr">
+            <div class="ing-icon" aria-hidden="true">🌺</div>
+            <h3>Saffron</h3>
+            <p>Hand-picked crimson Pampore Mongra kesar stigmas.</p>
+          </div>
+
+          <div class="ingredient-card ing-5" data-origin="bl">
+            <div class="ing-icon" aria-hidden="true">🌿</div>
+            <h3>Cardamom</h3>
+            <p>Aromatic bold green Idukki elaichi pods crushed to order.</p>
+          </div>
+
+          <div class="ingredient-card ing-6" data-origin="br">
+            <div class="ing-icon" aria-hidden="true">🍯</div>
+            <h3>Sugar</h3>
+            <p>Sulphur-free organic cane crystals &amp; delicate rock mishri.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. OUR STORY SECTION
+    ========================================================= -->
+    <section id="our-story" class="story-section">
+      <div class="section-container story-grid">
+        <div class="story-media-col">
+          <div class="story-arch-frame">
+            <img
+              src="assets/images/story-artisan.jpg"
+              alt="Master halwai artisan shaping golden Motichoor laddus over a traditional brass tray"
+              class="story-main-img"
+              width="620"
+              height="760"
+              loading="lazy"
+              data-fallback="story"
+            />
+          </div>
+          <div class="story-floating-card" data-parallax="0.06">
+            <span class="story-year">70+ Years</span>
+            <p>Three generations of royal halwai mastery passed down by hand.</p>
+          </div>
+        </div>
+
+        <div class="story-text-col">
+          <span class="section-kicker section-kicker--burgundy">Our Heritage</span>
+          <h2 class="section-title section-title--dark">Generations of Sweet Traditions</h2>
+          <p class="story-lead">
+            Born in a sunlit Jaipur courtyard in 1954, MITHAAS began with one brass kadhai, a marble slab, and an unwavering vow: never rush time, never compromise purity.
+          </p>
+
+          <div class="story-pillars">
+            <article class="story-pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>Artisan Craftsmanship</h3>
+                <p>Our karigars judge sugar-thread consistency by touch and aroma—preserving tactile wisdom no machine can imitate.</p>
+              </div>
+            </article>
+            <article class="story-pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>Dawn-Fresh Preparation</h3>
+                <p>Every batch is folded, piped, and dressed in small quantities at 4 AM so each sweet reaches your table vibrant and fragrant.</p>
+              </div>
+            </article>
+            <article class="story-pillar">
+              <span class="pillar-num">03</span>
+              <div>
+                <h3>Authentic Flavours</h3>
+                <p>Zero artificial essences, zero preservatives—only pure saffron threads, crushed green cardamom, and sun-kissed nuts.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. FESTIVE COLLECTION SECTION
+    ========================================================= -->
+    <section id="collections" class="festive-section">
+      <canvas id="festiveParticlesCanvas" class="particles-canvas" aria-hidden="true"></canvas>
+
+      <div class="section-container">
+        <div class="festive-header">
+          <span class="section-kicker section-kicker--gold">Royal Gifting</span>
+          <h2 class="section-title section-title--light">The Festive Collection</h2>
+          <p class="festive-sub">
+            Heirloom velvet and gold-embossed keepsake boxes tailored for India’s grandest celebrations.
+          </p>
+        </div>
+
+        <div class="festive-showcase">
+          <div class="festive-hero-visual">
+            <div class="festive-box-rotator" id="festiveBoxRotator">
+              <img
+                src="assets/images/festive-box.jpg"
+                alt="Royal burgundy and gold Indian festive mithai gift box surrounded by diyas and marigolds"
+                class="festive-hero-img"
+                width="560"
+                height="560"
+                loading="lazy"
+                data-fallback="festive"
+              />
+            </div>
+          </div>
+
+          <div class="festive-cards-grid">
+            <article class="festive-card" data-collection="Diwali Gift Boxes">
+              <div class="festive-card-icon">🪔</div>
+              <h3>Diwali Gift Boxes</h3>
+              <p>24-piece luminous keepsake trunks paired with brass diyas and hand-rolled saffron laddus.</p>
+              <div class="festive-card-meta">
+                <span>From ₹2,400</span>
+                <button type="button" class="btn-collection" data-collection-name="Diwali Gift Boxes">Preview Box</button>
+              </div>
+            </article>
+
+            <article class="festive-card" data-collection="Wedding Hampers">
+              <div class="festive-card-icon">💍</div>
+              <h3>Wedding Hampers</h3>
+              <p>Bespoke royal trousseau boxes monogrammed in gold foil with silver-varq Kaju Katli &amp; dry fruit barfi.</p>
+              <div class="festive-card-meta">
+                <span>From ₹4,800</span>
+                <button type="button" class="btn-collection" data-collection-name="Wedding Hampers">Preview Box</button>
+              </div>
+            </article>
+
+            <article class="festive-card" data-collection="Rakhi Specials">
+              <div class="festive-card-icon">🧵</div>
+              <h3>Rakhi Specials</h3>
+              <p>Warm nostalgic assortments of Kesar Peda, Soan Papdi, and handcrafted artisan rakhis.</p>
+              <div class="festive-card-meta">
+                <span>From ₹1,450</span>
+                <button type="button" class="btn-collection" data-collection-name="Rakhi Specials">Preview Box</button>
+              </div>
+            </article>
+
+            <article class="festive-card" data-collection="Celebration Boxes">
+              <div class="festive-card-icon">👑</div>
+              <h3>Celebration Boxes</h3>
+              <p>Curated corporate and milestone gifting boxes designed for effortless luxury across India.</p>
+              <div class="festive-card-meta">
+                <span>From ₹1,850</span>
+                <button type="button" class="btn-collection" data-collection-name="Celebration Boxes">Preview Box</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. TESTIMONIALS SECTION
+    ========================================================= -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="section-container">
+        <div class="testimonials-header">
+          <span class="section-kicker section-kicker--burgundy">Connoisseur Praise</span>
+          <h2 class="section-title section-title--dark">Loved Across Celebrations</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-quote">
+              “The Motichoor Laddu literally dissolved on my palate—each tiny pearl tasted of warm saffron and pure Bilona ghee. We ordered 120 wedding hampers and every guest asked where they came from.”
+            </p>
+            <div class="testimonial-author">
+              <div class="author-monogram">AR</div>
+              <div>
+                <h4>Ananya Rathore</h4>
+                <span>Royal Wedding Collection &middot; Udaipur</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-quote">
+              “Their Kaju Katli is the benchmark of restraint—silky, never overly sweet, with genuine silver varq and crisp diamond edges. Opening a MITHAAS box feels like unwrapping fine jewellery.”
+            </p>
+            <div class="testimonial-author">
+              <div class="author-monogram">VK</div>
+              <div>
+                <h4>Vikramaditya Kapoor</h4>
+                <span>Diwali Corporate Gifting &middot; New Delhi</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-quote">
+              “Warm Gulab Jamun and chilled Kesar Rasmalai brought back childhood winters at my grandmother’s home. Pure nostalgia elevated into extraordinary culinary art.”
+            </p>
+            <div class="testimonial-author">
+              <div class="author-monogram">SM</div>
+              <div>
+                <h4>Dr. Shalini Mehta</h4>
+                <span>Family Celebration Box &middot; Mumbai</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       11. FOOTER
+  ========================================================= -->
+  <footer id="contact" class="footer">
+    <div class="section-container footer-inner">
+      <div class="footer-brand-col">
+        <a href="#home" class="footer-logo">
+          <span class="logo-ornament" aria-hidden="true">✦</span>
+          <span>MITHAAS</span>
+        </a>
+        <p class="footer-tagline">
+          The Art of Indian Sweets. Handcrafted in small dawn batches with heirloom recipes, Pampore saffron, and pure desi ghee.
+        </p>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="footer-instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+          </svg>
+          <span>@mithaas.atelier</span>
+        </a>
+      </div>
+
+      <div class="footer-links-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#our-story">Our Story</a></li>
+          <li><a href="#sweets">Signature Sweets</a></li>
+          <li><a href="#collections">Festive Collections</a></li>
+          <li><a href="#magic-motichoor">Magic of Motichoor</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h3>Flagship Atelier</h3>
+        <address>
+          14 Johari Heritage Lane, C-Scheme<br />
+          Jaipur, Rajasthan 302001<br />
+          <a href="tel:+911412345678">+91 141 234 5678</a><br />
+          <a href="mailto:concierge@mithaas.in">concierge@mithaas.in</a>
+        </address>
+        <p class="atelier-hours">Daily: 8:30 AM – 10:00 PM IST</p>
+      </div>
+
+      <div class="footer-newsletter-col">
+        <h3>Royal Dispatch</h3>
+        <p>Receive seasonal harvest notes, festive box previews, and limited-batch invitations.</p>
+        <form id="newsletterForm" class="newsletter-form" novalidate>
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <div class="newsletter-input-group">
+            <input
+              type="email"
+              id="newsletterEmail"
+              name="email"
+              placeholder="Enter your email"
+              required
+              autocomplete="email"
+            />
+            <button type="submit" class="newsletter-submit">Join</button>
+          </div>
+          <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="section-container footer-bottom-inner">
+        <p>&copy; <span id="currentYear">2026</span> MITHAAS Heritage Confectionery. All rights reserved.</p>
+        <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       INTERACTIVE SWEET / COLLECTION EXPLORE MODAL & TASTING DRAWER
+  ========================================================= -->
+  <div class="modal-backdrop" id="sweetModalBackdrop" aria-hidden="true">
+    <div class="sweet-modal" role="dialog" aria-modal="true" aria-labelledby="modalSweetTitle">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-image-pane">
+          <img id="modalSweetImg" src="" alt="" />
+        </div>
+        <div class="modal-content-pane">
+          <span class="modal-kicker" id="modalSweetBadge">Signature Craft</span>
+          <h3 class="modal-title" id="modalSweetTitle">Motichoor Laddu</h3>
+          <p class="modal-desc" id="modalSweetDesc"></p>
+
+          <div class="modal-meta">
+            <div>
+              <span class="meta-label">Key Notes</span>
+              <span class="meta-value" id="modalSweetNotes"></span>
+            </div>
+            <div>
+              <span class="meta-label">Shelf Freshness</span>
+              <span class="meta-value" id="modalSweetShelf"></span>
+            </div>
+          </div>
+
+          <div class="modal-weight-selector" id="modalWeightWrap">
+            <span class="meta-label">Select Portion</span>
+            <div class="weight-pills" role="group" aria-label="Select weight">
+              <button type="button" class="weight-pill" data-mult="0.55" data-label="250g">250g</button>
+              <button type="button" class="weight-pill active" data-mult="1" data-label="500g">500g</button>
+              <button type="button" class="weight-pill" data-mult="1.9" data-label="1kg">1kg</button>
+            </div>
+          </div>
+
+          <div class="modal-action-row">
+            <div class="modal-price" id="modalSweetPrice">₹720</div>
+            <button type="button" class="btn-luxury-primary" id="modalAddToBoxBtn">
+              Add to Tasting Box
+            </button>
+          </div>
+          <p class="modal-confirm" id="modalConfirmMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tasting Box Slide-Over Drawer -->
+  <aside class="tasting-drawer" id="tastingDrawer" aria-hidden="true" aria-label="Curated Tasting Box">
+    <div class="tasting-drawer-header">
+      <div>
+        <span class="section-kicker section-kicker--gold">Curated Selection</span>
+        <h3>Your Tasting Box</h3>
+      </div>
+      <button type="button" class="modal-close" id="closeTastingDrawerBtn" aria-label="Close tasting box">&times;</button>
+    </div>
+    <div class="tasting-drawer-body" id="tastingList">
+      <p class="tasting-empty">Your velvet tasting box is empty. Explore our signature sweets to curate an assortment.</p>
+    </div>
+    <div class="tasting-drawer-footer">
+      <div class="tasting-total-row">
+        <span>Estimated Total</span>
+        <strong id="tastingTotal">₹0</strong>
+      </div>
+      <button type="button" class="btn-luxury-primary btn-full" id="requestConciergeBtn">
+        Request Atelier Order
+      </button>
+      <p class="tasting-concierge-msg" id="tastingConciergeMsg" role="status"></p>
+    </div>
+  </aside>
+
+  <!-- GSAP & Plugins via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+
+  <!-- Application Scripts -->
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
